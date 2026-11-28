@@ -1,0 +1,18 @@
+{
+  "tests_passed": 9,
+  "recognizer": "fake; no model download or inference",
+  "covered": [
+    "explicit Tamil transcribe task",
+    "English-only model guard",
+    "full cache reuse",
+    "legacy cache reuse",
+    "source-time retry offsets",
+    "no automatic retry merge",
+    "corrected transcript backup",
+    "combining-mark preservation",
+    "caption boundaries at cuts",
+    "mechanical speech review flags"
+  ],
+  "real_media_smoke_test": "passed",
+  "actual_tamil_recognition_accuracy": "not tested: no supplied Tamil footage"
+}

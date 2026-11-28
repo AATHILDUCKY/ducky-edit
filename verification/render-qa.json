@@ -1,0 +1,27 @@
+{
+  "file": "/tmp/ducky-edit-check/project/hyperframes-test.mp4",
+  "full_decode_ok": true,
+  "expected_duration": 7.641667,
+  "actual_duration": 7.666667,
+  "audio_measurements": {
+    "input_i": "-15.87",
+    "input_tp": "-1.49",
+    "input_lra": "1.30",
+    "input_thresh": "-26.03",
+    "output_i": "-15.80",
+    "output_tp": "-1.04",
+    "output_lra": "0.90",
+    "output_thresh": "-25.91",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.20"
+  },
+  "errors": [],
+  "warnings": [],
+  "visual_review": "PENDING: open sheets, inspect graphics landings and moving playback",
+  "audio_review": "PENDING: listen if a playback/listening tool is available; measurements alone are not listening",
+  "state": {
+    "plan_sha256": "a727de489542a9f47874d8a223367153fea8086ffb7ad4503401eeac672d3533",
+    "transcript_sha256": "e1ce28f3098f5f116a7f1329bdffdc6dc8a72bf6a7fd0323e4f9f2d463f42719",
+    "source_sha256": "2d2a1dd708a3e3ea021b333056d69638d8f9bfc067febd4583e2d8f8feee0d96"
+  }
+}

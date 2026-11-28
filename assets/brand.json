@@ -1,0 +1,48 @@
+{
+  "name": "Ducky",
+  "palette": {
+    "accent": "#FFDE00",
+    "ink": "#101114",
+    "white": "#FFFFFF",
+    "violet": "#494354",
+    "paper": "#F6F2E7",
+    "warm": "#FFAA64"
+  },
+  "palette_note": "Representative colours chosen from the supplied logo; not an official brand specification.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "fonts": {
+    "caption": "Montserrat",
+    "body": "Montserrat",
+    "tamil": "Noto Sans Tamil"
+  },
+  "caption": {
+    "font_size": 68,
+    "max_words": 4,
+    "max_chars": 26,
+    "x": 540,
+    "y": 1415,
+    "max_width": 820
+  },
+  "outro": {
+    "enabled": true,
+    "path": "video-assets/instagram-end.MOV",
+    "fit": "contain",
+    "preserve_audio": true
+  },
+  "style": {
+    "default": "light",
+    "approved_reference": "aboutskill-modern-v4",
+    "background": "#FFFFFF",
+    "text": "#101114",
+    "accent": "#FFDE00",
+    "layout_hold_seconds": [
+      3,
+      4
+    ],
+    "caption_layout_note": "Full-footage chest band by default; split divider and graphics bands are authored per scene. See references/approved-style.md."
+  }
+}

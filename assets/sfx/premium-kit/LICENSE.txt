@@ -1,0 +1,3 @@
+Recorded sound effects: Creative Commons CC0 1.0 Universal public-domain dedication.
+Each creator and original source page is recorded in manifest.json and CREDITS.txt.
+Source pages checked 2026-11-28. License: https://creativecommons.org/publicdomain/zero/1.0/

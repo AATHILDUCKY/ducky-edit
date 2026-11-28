@@ -1,0 +1,42 @@
+tools
+  ok    ffmpeg 7.0.2-static
+  ok    ffmpeg libvpx (alpha WebM memes)
+  ok    ffmpeg libass
+  ok    node v24.22.0
+  MISS  hyperframes 0.8.159 (scripts/HF_VERSION)  ->  bash /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/hf.sh --version (needs network once)
+  WARN  HF_VERSION=0.9.104 overrides scripts/HF_VERSION (0.8.159): renders here differ from the other machine; unset it after the test
+  ok    no unpinned hyperframes calls in the skill
+  WARN  x264 threads not pinned: these encodes give different bytes on each Mac (pass -threads from scripts/X264_THREADS right after libx264; no VideoToolbox encoder):
+          /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/recipes/seoul-list/seoul.py:87:        sh(["ffmpeg", "-v", "error", "-y", "-i", plate, "-an", "-vf", "tpad=stop_mode=clone:stop_duration=1.0", "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-g", "30",
+          /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/recipes/seoul-list/seoul.py:241:        sh(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f"{G['P']}/{st}", "-frames:v", str(n), "-r", "30", "-c:v", "libx264", "-crf", "14",
+          /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/open_pause.py:163:             "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-g", "30", out])
+          /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/open_pause.py:182:         "-map", "[o]", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-g", "30",
+  MISS  whisper  ->  pip install openai-whisper (or set WHISPER=/path)
+  ok    yt-dlp 2026.11.23
+  ok    python numpy (/home/ducky/Desktop/my-projects/ducky-edit/.tools/venv/bin/python)
+  MISS  opencv  ->  pip install opencv-python
+  MISS  python google-genai (B-roll people/line checks, QA)  ->  /home/ducky/Desktop/my-projects/ducky-edit/.tools/venv/bin/python -m pip install google-genai
+  ok    python pillow
+keys
+  MISS  GEMINI_API_KEY (insert_prep.py, broll_vision.py, broll_qa.py people/match: unchecked shots fail)  ->  export GEMINI_API_KEY=... or put GEMINI_API_KEY=... in /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/.env (free key: aistudio.google.com/apikey)
+  opt   ELEVENLABS_API_KEY not set: only scripts/tts_elevenlabs.py (explainer voiceover) needs it -> /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/.env
+  opt   DeepFilterNet not set up: scripts/denoise.sh installs it on first use (needs python3.11 + uv)
+optional tools (the core skill works without them)
+  ok    Paper Shaders bundle (templates/vendor/hf-paper.js)
+  opt   animated emoji not fetched: emoji beats fall back to the font glyph -> python3 -I /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/emoji_fetch.py (needs ffmpeg libvpx-vp9)
+  opt   film-look LUTs not generated: only look.film needs them -> bash /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/setup_looks.sh (venv ~/.venvs/ghost-looks)
+  opt   BiRefNet matte not set up: behind beats fall back to hyperframes remove-background (u2net), cutout beats need it -> bash /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/setup_matte.sh (~2.6 GB with weights)
+  opt   audio QA venv not set up: only autocut --vad, vad_pauses.py and voice_enhance.py need it -> bash /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/setup_audioqa.sh
+  opt   caption metrics venv not set up: only needed to add a font to the caption templates -> bash /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/setup_captions.sh
+recipes
+  ok    Seoul list / RESULT fonts (Inter Tight, Playfair Display, OFL)
+  opt   Seoul list emoji missing (waving-hand,hand-splayed,point-right,running,yum,eyes,fire) -> python3 -I /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/emoji_fetch.py --only waving-hand,hand-splayed,point-right,running,yum,eyes,fire
+  opt   send-swoosh not fetched (Seoul list outro) -> python3 /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/sfx_fetch.py --only send-swoosh
+library
+  MISS  sfx kit (27 files)  ->  python3 /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/library_restore.py --sfx-only
+  opt   memes: none (public edition; add clips you have rights to with scripts/meme_add.py)
+  MISS  music beds  ->  python3 /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/scripts/library_restore.py --music-only
+toolchain vs the other machine (scripts/toolchain.py: records this one in library/toolchain/, compares)
+  opt   no other machine recorded in /home/ducky/Desktop/my-projects/ducky-edit/vendor/ghost-editor/library/toolchain (run toolchain.py record there; doctor.sh does)
+
+10 ok, 7 missing

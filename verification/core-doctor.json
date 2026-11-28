@@ -1,0 +1,37 @@
+{
+  "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "ffprobe": "ffprobe version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2024 the FFmpeg developers",
+  "filters": {
+    "subtitles": true,
+    "loudnorm": true,
+    "zscale": true,
+    "tonemap": true
+  },
+  "packages": {
+    "faster_whisper": true,
+    "PIL": true,
+    "numpy": true,
+    "requests": true,
+    "librosa": true,
+    "matplotlib": true
+  },
+  "files": {
+    "assets/logo.png": true,
+    "video-assets/instagram-end.MOV": true,
+    "assets/fonts/Montserrat.ttf": true,
+    "assets/fonts/Manrope.ttf": true,
+    "assets/fonts/NotoSansTamil.ttf": true
+  },
+  "companions": {
+    "hyperframes": true,
+    "hyperframes-cli": true,
+    "ffmpeg-skill": true,
+    "synthcut": true,
+    "data-animation": true,
+    "threejs-animation": true,
+    "claude-shorts": true
+  },
+  "hyperframes_runtime": true,
+  "transcription_performed": false,
+  "core_ready": true
+}

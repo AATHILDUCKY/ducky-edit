@@ -1,0 +1,104 @@
+{
+  "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "ffprobe": "ffprobe version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2024 the FFmpeg developers",
+  "filters": {
+    "subtitles": true,
+    "loudnorm": true,
+    "zscale": true,
+    "tonemap": true
+  },
+  "packages": {
+    "faster_whisper": true,
+    "PIL": true,
+    "numpy": true,
+    "requests": true,
+    "librosa": true,
+    "matplotlib": true
+  },
+  "files": {
+    "assets/logo.png": true,
+    "video-assets/instagram-end.MOV": true,
+    "assets/fonts/Montserrat.ttf": true,
+    "assets/fonts/Manrope.ttf": true,
+    "assets/fonts/NotoSansTamil.ttf": true
+  },
+  "companions": {
+    "hyperframes": true,
+    "hyperframes-cli": true,
+    "ffmpeg-skill": true,
+    "synthcut": true,
+    "data-animation": true,
+    "threejs-animation": true,
+    "claude-shorts": true
+  },
+  "hyperframes_runtime": true,
+  "transcription_performed": false,
+  "core_ready": true,
+  "skill": "ducky-edit",
+  "installed_for": [
+    "Codex",
+    "Claude Code",
+    "shared Agent Skills"
+  ],
+  "hyperframes_version": "0.9.104",
+  "gsap_version": "3.14.2",
+  "font_families": [
+    "Montserrat",
+    "Manrope",
+    "Noto Sans Tamil"
+  ],
+  "cc0_sound_count": 27,
+  "user_footage_transcribed": false,
+  "asr_test": "Imports verified; no recognition job run, as requested",
+  "local_asr_dependency_reuse": "Existing compatible Python 3.12 ASR packages reused through .tools/venv site path; requirements.lock.txt enables a fresh portable install.",
+  "optional_companion_status": {
+    "ghost_editor": "Source recipes/helpers installed; full upstream doctor has 7 missing items because its separate old HyperFrames pin, openai-whisper, OpenCV, Gemini package/key, Mixkit kit and music are not part of this local Ducky route. Ducky uses its own current HyperFrames, faster-whisper and 27 CC0 sounds. Mac-only OCR is unsupported here.",
+    "synthcut": "Skill/source installed; desktop/MCP engine build deferred until specifically needed.",
+    "claude_shorts": "Skill/source and local ASR available; optional MediaPipe tracking, PyTorch and Remotion renderer deferred.",
+    "data_animation": "All 3 skill sources bundled; default implementation translates precise data timing into HyperFrames.",
+    "video_use": "Helpers and dependencies verified; ElevenLabs API transcription disabled."
+  },
+  "verification": {
+    "skill_validator": "passed",
+    "real_ffmpeg_render": "passed; no decode/duration errors",
+    "hyperframes_browser_render": "passed; generated fixture, English/Tamil captions and complete outro",
+    "selftest": "passed reordered word map, split-word rejection, stale transcript rejection, source preservation, silent MOV and real render",
+    "sound_audition": "Not performed; library installation only, no sounds chosen for a user edit.",
+    "hyperframes_final_check": {
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "runtime_errors": 0,
+      "layout_errors": 0,
+      "layout_warnings": 0,
+      "contrast_errors": 0
+    },
+    "no_recognition_job_performed": true
+  },
+  "tamil_workflow": {
+    "editor": "Current AI agent; no additional AI sessions, hosted APIs or subagents",
+    "recognition": "Local multilingual faster-whisper with explicit transcribe task; Tamil language hint when known",
+    "review": "speech-review.md / speech-review.json; meaning reviewed by current agent",
+    "retry": "Cached source-time windows with restored offsets; verified corrections merged by current agent",
+    "captions": "Whole Tamil words, combining marks preserved, up to three words per Tamil/mixed chunk, per-word Tamil/Latin font selection in HyperFrames",
+    "cache": "Legacy caches reused; corrected transcripts backed up before full replacement",
+    "verification": "9 mocked-ASR tests plus real-media smoke test; no user speech recognition run",
+    "browser_check": {
+      "lint": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "runtime": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "layout": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "contrast": {
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0xf1fe980] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from 'segments.txt':
+  Duration: N/A, start: 0.000000, bitrate: 5018 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5018 kb/s, 60 fps, 60 tbr, 15360 tbn
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.3.100 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'picture.mp4':
+  Metadata:
+    encoder         : Lavf61.1.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 5018 kb/s, 60 fps, 60 tbr, 15360 tbn
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.3.100 libx264
+Press [q] to stop, [?] for help
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x71cf7c022ac0] Auto-inserting h264_mp4toannexb bitstream filter
+[out#0/mp4 @ 0xf257d40] video:14111KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.108166%
+size=   14127KiB time=00:00:20.51 bitrate=5640.5kbits/s speed= 673x    

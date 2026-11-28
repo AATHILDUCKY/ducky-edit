@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/home/ducky/.codex/skills/ducky-edit",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/ghost-editor",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/video-use",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/hyperframes",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/hyperframes-cli",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/ffmpeg-skill",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/threejs-animation",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/threejs-fundamentals",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/claude-shorts",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/synthcut",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/data-animation",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/animated-infographic",
+    "status": "registered"
+  },
+  {
+    "path": "/home/ducky/.codex/skills/presentation-video",
+    "status": "registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/ducky-edit",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/ghost-editor",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/video-use",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/hyperframes",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/hyperframes-cli",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/ffmpeg-skill",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/threejs-animation",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/threejs-fundamentals",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/claude-shorts",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/synthcut",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/data-animation",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/animated-infographic",
+    "status": "registered"
+  },
+  {
+    "path": "/home/ducky/.claude/skills/presentation-video",
+    "status": "registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/ducky-edit",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/ghost-editor",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/video-use",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/hyperframes",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/hyperframes-cli",
+    "status": "preserved existing different skill"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/ffmpeg-skill",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/threejs-animation",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/threejs-fundamentals",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/claude-shorts",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/synthcut",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/data-animation",
+    "status": "already registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/animated-infographic",
+    "status": "registered"
+  },
+  {
+    "path": "/home/ducky/.agents/skills/presentation-video",
+    "status": "registered"
+  }
+]

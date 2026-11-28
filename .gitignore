@@ -1,0 +1,10 @@
+.tools/
+__pycache__/
+*.pyc
+edit/
+dist/
+node_modules/
+.env
+vendor/**/.env
+vendor/**/.venv/
+vendor/**/node_modules/

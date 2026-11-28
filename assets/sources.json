@@ -1,0 +1,326 @@
+[
+  {
+    "path": "assets/fonts/Montserrat.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+    "license": "SIL OFL 1.1",
+    "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+  },
+  {
+    "path": "assets/fonts/Montserrat-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/OFL.txt",
+    "license": "SIL OFL 1.1",
+    "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+  },
+  {
+    "path": "assets/fonts/Manrope.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+    "license": "SIL OFL 1.1",
+    "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+  },
+  {
+    "path": "assets/fonts/Manrope-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "license": "SIL OFL 1.1",
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+  },
+  {
+    "path": "assets/fonts/NotoSansTamil.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstamil/NotoSansTamil%5Bwdth%2Cwght%5D.ttf",
+    "license": "SIL OFL 1.1",
+    "sha256": "aa3a9b321f4b0bb2c40203ffbde9af89713227866e0e13f76e5b9eeea727cf88"
+  },
+  {
+    "path": "assets/fonts/NotoSansTamil-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstamil/OFL.txt",
+    "license": "SIL OFL 1.1",
+    "sha256": "f8ff8ce7d0a81bf8d5e121c635ef027250c531f2fd37d5988b8dd6e45f19d7f1"
+  },
+  {
+    "path": "assets/sfx/cc0-gong-hit.wav",
+    "sha256": "9725fe579bf7c6678bbe2b6c1222e16989680c990e305c9c3c0720277b6260f6",
+    "source": "https://freesound.org/people/rabban625/sounds/436486/ \"gong-013.wav\" by rabban625 (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-piano-sting.wav",
+    "sha256": "b7162baeeb3bd3cdf94c2536e7e8c6d609d5876b3271d649ed22ff31c86df68a",
+    "source": "https://freesound.org/people/ecfike/sounds/183500/ \"Piano Cord.wav\" by ecfike (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-dark-sting.wav",
+    "sha256": "704e668ab18f547c9631127162ccf5ae4b8e553fbeed47b2f3982adc18decc57",
+    "source": "https://freesound.org/people/nomiqbomi/sounds/578577/ \"Dark Crescendo 3\" by nomiqbomi (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-wood-plane.wav",
+    "sha256": "a5f9e07066635294eb97e3b68d27f5ef905ebde02f2f9a4a029d4b073ea10075",
+    "source": "https://freesound.org/people/DeqstersLab/sounds/847374/ \"Victor No. 5, Face Planing, Doug Fir\" by DeqstersLab (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-wow-voice.wav",
+    "sha256": "8d07df242defe77ebcd24c3d993fb64bedcebe825d07f65c8ea78df3626397b7",
+    "source": "https://freesound.org/people/willy_ineedthatapp_com/sounds/167355/ \"wow.mp3\" by willy_ineedthatapp_com (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-swell-short.wav",
+    "sha256": "e893eacf12dae0ea03916876ea4ccb8ec58f4f46bec3ccec223ee3b769760301",
+    "source": "https://freesound.org/people/jordivburgel/sounds/218354/ \"Movie Short Swell\" by jordivburgel (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-paper-riffle.wav",
+    "sha256": "224a52030a7bf896c89acfb7cd1afd397e96f2c3c96fa0b4f431a2b2ad6f5067",
+    "source": "https://freesound.org/people/davidbain/sounds/136778/ \"Page Turn\" by davidbain (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-oh-no-voice.wav",
+    "sha256": "491ad3b068977bef210432aa625aa34179f37ca397187cafcecb4f1b9d920de4",
+    "source": "https://freesound.org/people/Sadiquecat/sounds/801386/ \"Fear - ohno ohno ohno\" by Sadiquecat (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-metal-clang.wav",
+    "sha256": "25aa8664e089b00f25273ac8d931360807f5fcb381b1bc7a4bf76bf55cd99bed",
+    "source": "https://freesound.org/people/jasonLON/sounds/125404/ \"Metallic Clang.aif\" by jasonLON (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-whoosh-reverse.wav",
+    "sha256": "6e57688ff74f67c0e9f80086f865f4e711b3d13379dcab2051c52a4dd4192002",
+    "source": "https://freesound.org/people/SlavicMagic/sounds/446010/ \"Backwards Whoosh\" by SlavicMagic (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-whip-crack.wav",
+    "sha256": "bef97f092468924d61d14492752f139d9355390b26c0a4aba6f8c8901f66240a",
+    "source": "https://freesound.org/people/SciFiSounds/sounds/529925/ \"Whip Crack.m4a\" by SciFiSounds (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-tada.wav",
+    "sha256": "2106ed8f760016c2392cf4a5355cbe56a49b37f614f291c714181839c400f67c",
+    "source": "https://freesound.org/people/plasterbrain/sounds/397355/ \"Tada Fanfare A\" by plasterbrain (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-group-ooh.wav",
+    "sha256": "f7b5506f24db5b23a61ce19237dc7bfacde9735f7072f6872489cfc84a4dcbc4",
+    "source": "https://freesound.org/people/CHallSmith/sounds/870650/ \"Group Ooh 1\" by CHallSmith (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-glass-break.wav",
+    "sha256": "2d97d250523cfba5b516657c3603d0bb826df25b4ff7cb2f0bc2a36305799c6b",
+    "source": "https://freesound.org/people/avrahamy/sounds/141563/ \"Glass Break\" by avrahamy (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-error-beep.wav",
+    "sha256": "76f7b1306e7885131ebfe4ddbc82551b99da469f228ac965380d171c0c66b882",
+    "source": "https://freesound.org/people/JonnyRuss01/sounds/478191/ \"Beep_Error_1.wav\" by JonnyRuss01 (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-huh-voice.wav",
+    "sha256": "d09280e3ce33464d28d808151cb16e41101c442c67063f32218a77699140b306",
+    "source": "https://freesound.org/people/davdud101/sounds/150505/ \"Huh? - Vocal\" by davdud101 (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-riser-short.wav",
+    "sha256": "cd758042db56fd36d7197545c65fcae6c5dad4f31c03374e1f0b16ce47a85a57",
+    "source": "https://freesound.org/people/syntheffects/sounds/685256/ \"Riser sound effect short.wav\" by syntheffects (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-deep-boom.wav",
+    "sha256": "f96e70149de49bc56240da15ced7211f90561cae616bf177869947724e9ee680",
+    "source": "https://freesound.org/people/Za-Games/sounds/539968/ \"Deep Boom\" by Za-Games (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-air-horn.wav",
+    "sha256": "46f43820711fe04ca0030da30148514b6c787e6112d674e34088fa9361d904c3",
+    "source": "https://freesound.org/people/jacksonacademyashmore/sounds/414208/ \"Airhorn\" by jacksonacademyashmore (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-vinyl-scratch.wav",
+    "sha256": "6020416a1aed240dad3b80c60f9224af2a208500e29a20f3b40a7dade84a1656",
+    "source": "https://freesound.org/people/ludvique/sounds/71853/ \"record_scratch.wav\" by ludvique (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-oof-voice.wav",
+    "sha256": "cb5847d2491f1969f6b6c58bc1a2f6f6b6610c8397b8a951e0506ece9911e016",
+    "source": "https://freesound.org/people/unfa/sounds/719053/ \"Oof (original)\" by unfa (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-glitch-hit.wav",
+    "sha256": "936b4693b4c3e09704c5b16d020b701fd1f75efa161d8ce46316b3a3e4e93d5d",
+    "source": "https://freesound.org/people/h0p1r4e7o/sounds/673773/ \"Glitch SFX - 1 sek.wav\" by h0p1r4e7o (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-bike-honk.wav",
+    "sha256": "a3b5cf3f44effcada624c58c5b08ed38a7fa67562b2fe9ce8d35a3e0d90df56d",
+    "source": "https://freesound.org/people/AntumDeluge/sounds/188039/ \"Bicycle Horn\" by AntumDeluge (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-cartoon-zip.wav",
+    "sha256": "ad76b733fea3c74d22573e7ecd9f1f819fb41e450df269f48347c23e02c33ee0",
+    "source": "https://freesound.org/people/se2001/sounds/541507/ \"Cartoon Quick Zip 02\" by se2001 (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-paper-flip.wav",
+    "sha256": "842e5d03b40d20dad665e60b0df68c3d348848553e16803ffa6412d55b299a04",
+    "source": "https://freesound.org/people/gynation/sounds/82379/ \"paper flip 3.wav\" by gynation (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-violin-sad.wav",
+    "sha256": "9f9a30620167de25e38e590c57c336fb77937794131d13dc643e52ea7d3d90da",
+    "source": "https://freesound.org/people/andyssoundbox/sounds/234311/ \"Hearts and Flowers.wav\" by andyssoundbox (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/sfx/cc0-cricket-chirp.wav",
+    "sha256": "2042f891c9d7b60380dac0a32fb85a3ba96c0b0d14fb9c7572b6f6cda5d731cb",
+    "source": "https://freesound.org/people/_sinny_/sounds/822935/ \"cricket chirping (slow)\" by _sinny_ (HQ preview, cdn.freesound.org/previews)",
+    "license": "CC0 1.0 public domain (Freesound; commercial OK, no credit, redistribution OK)",
+    "auditioned": false
+  },
+  {
+    "path": "assets/logo.png",
+    "source": "User supplied",
+    "license": "User provided; not relicensed",
+    "sha256": "8945a72ede4cb9fb31d47e604330046e0292a9d9607dd5c1d2d4e10c958d6ebc"
+  },
+  {
+    "path": "video-assets/instagram-end.MOV",
+    "source": "User supplied",
+    "license": "User provided; not relicensed",
+    "sha256": "5b12100e9607c305eea41c776fb24df772a2bc14ff6d63dffa6015dcf867d48f"
+  },
+  {
+    "path": "video-assets/youtube-end.MOV",
+    "source": "User supplied",
+    "license": "User provided; not relicensed",
+    "sha256": "d4947194fee31fbf98ac660ed3023ada654b3c5eb663254b0729f4477609ddef"
+  },
+  {
+    "path": "vendor/video-use",
+    "source": "https://github.com/browser-use/video-use",
+    "revision": "43cfc566833548093455c9d4a46bd69913b7e552",
+    "license_file": "vendor/video-use/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "fabe346afba19f57e660b62a08b4b37d823db80b09c3714094c85bf7b5ce3eba"
+  },
+  {
+    "path": "vendor/ghost-editor",
+    "source": "https://github.com/kurbaitaev/ghost-editor",
+    "revision": "d71bdb62d8e8280f05d6271bb72610ca83d38d8a",
+    "license_file": "vendor/ghost-editor/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "24268c8f6e3e956a3cd2a897a0dde31e41ebeed32f891345ff2f0daaf8cb163e"
+  },
+  {
+    "path": "vendor/claude-shorts",
+    "source": "https://github.com/AgriciDaniel/claude-shorts",
+    "revision": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+    "license_file": "vendor/claude-shorts/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "26f65f159778c83741c3c86f536cd342e0c0309de9fa5170b7636089715fade8"
+  },
+  {
+    "path": "vendor/threejs-skills",
+    "source": "https://github.com/cloudai-x/threejs-skills",
+    "revision": "0e181866f095b5f06d005133876e926515390d95",
+    "license_file": "vendor/threejs-skills/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "7901f6eb073c767263b7ef12d0503f80e439a56cef3edeca97245446f48c9f85"
+  },
+  {
+    "path": "vendor/data-animation-skills",
+    "source": "https://github.com/iart-ai/data-animation-skills",
+    "revision": null,
+    "license_file": "vendor/data-animation-skills/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "19d159858be22cac55e798f140b68e0a77322f206339c2411494113046a711e5"
+  },
+  {
+    "path": "vendor/synthcut",
+    "source": "https://github.com/Relo-video/SynthCut",
+    "revision": null,
+    "license_file": "vendor/synthcut/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "bdf84aaa3b2c9b61b6169ad83e7186692d10895d8d36abbe603024736cf663ac"
+  },
+  {
+    "path": "vendor/ffmpeg-skill",
+    "source": "https://github.com/kajisho5/ffmpeg-skill",
+    "revision": null,
+    "license_file": "vendor/ffmpeg-skill/LICENSE",
+    "retrieved": "2026-11-28",
+    "distribution": "Source files; optional engines are lazy. See integrations.md.",
+    "source_snapshot_sha256": "ec3bf01ab455aef6e25b5f8d569ab52e5ab183111608fa0ca9d523881a76d91f"
+  },
+  {
+    "path": "companions/hyperframes",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "npm_package": "hyperframes@0.9.104",
+    "license_file": "companions/hyperframes/LICENSE"
+  },
+  {
+    "path": "companions/hyperframes-cli",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "npm_package": "hyperframes@0.9.104",
+    "license_file": "companions/hyperframes-cli/LICENSE"
+  },
+  {
+    "path": "companions/media-use",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "npm_package": "hyperframes@0.9.104",
+    "license_file": "companions/media-use/LICENSE"
+  }
+]

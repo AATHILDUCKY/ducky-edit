@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ducky Edit"
+  short_description: "Light creator edits with split views and recorded SFX"
+  icon_small: "./assets/logo.png"
+  icon_large: "./assets/logo.png"
+  brand_color: "#FFDE00"
+  default_prompt: "Use $ducky-edit to edit sample-video.mp4 in the approved light style with 3–4-second layouts, creator footage, split animation and recorded SFX; deliver the final MP4."
